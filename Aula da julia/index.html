@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Doceria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Doceria 🍰</header>
+
+<main>
+
+    <section>
+        <h2>Fazer pedido</h2>
+
+        <input type="text" id="cliente" placeholder="Nome do cliente">
+
+        <input type="text" id="telefone" placeholder="Telefone">
+
+        <select id="doce">
+            <option value="">Selecione um doce</option>
+            <option value="Brigadeiro">Brigadeiro</option>
+            <option value="Bolo de Cenoura">Bolo de Cenoura</option>
+            <option value="Bolo de Laranja">Bolo de Laranja</option>
+            <option value="Palha Italiana">Palha Italiana</option>
+            <option value="Copo da Felicidade">Copo da Felicidade</option>
+        </select>
+
+        <select id="bebida">
+            <option value="">Selecione uma bebida</option>
+            <option value="Refrigerante">Refrigerante</option>
+            <option value="Suco">Suco</option>
+            <option value="Água">Água</option>
+        </select>
+
+        <input type="number" id="preco" placeholder="Preço" readonly>
+
+        <button onclick="adicionarPedido()">Adicionar Pedido</button>
+    </section>
+
+    <section>
+        <h2>Pedidos</h2>
+        <ul id="listaPedidos"></ul>
+
+        <h3 id="totalPedidos">Total: R$ 0.00</h3>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
